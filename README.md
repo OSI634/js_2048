@@ -48,7 +48,7 @@ To run this project locally, you will need:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/OSI634/js_2048.git
+   git clone https://github.com/OSI634/js_2048
    ```
 
 2. Navigate to the project directory:
